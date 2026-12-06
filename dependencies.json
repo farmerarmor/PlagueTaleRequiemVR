@@ -1,0 +1,8 @@
+{
+  "openxr": {
+    "commit": "c07ad64839653712190e05dbd8cf460e1d239513",
+    "url": "https://codeload.github.com/KhronosGroup/OpenXR-SDK-Source/zip/c07ad64839653712190e05dbd8cf460e1d239513",
+    "sha256": "64553E3172B4D84E1DF2E029C77F290183FCB28AF8243DEBC6490BFFD908DC44",
+    "archivePrefix": "OpenXR-SDK-Source-c07ad64839653712190e05dbd8cf460e1d239513/"
+  }
+}

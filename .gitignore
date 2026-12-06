@@ -1,0 +1,11 @@
+/build*/
+/dist/
+/vendor/openxr-sdk/
+/vendor/.downloads/
+*.pdb
+*.obj
+*.lib
+*.exp
+*.log
+*.dmp
+__pycache__/
